@@ -5,15 +5,17 @@ export function Lightbox({ indice, fechar, trocar }) {
   const [zoom, setZoom] = useState(1)
   useEffect(() => { setZoom(1) }, [indice])
   useEffect(() => {
+    if (indice === null) return
     const onKey = (e) => {
       if (e.key === 'Escape') fechar()
       if (e.key === 'ArrowRight') trocar(1)
       if (e.key === 'ArrowLeft') trocar(-1)
     }
     window.addEventListener('keydown', onKey)
+    const anterior = document.body.style.overflow
     document.body.style.overflow = 'hidden'
-    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
-  }, [fechar, trocar])
+    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = anterior }
+  }, [indice, fechar, trocar])
   if (indice === null) return null
   const foto = galeria[indice]
   return (
