@@ -41,7 +41,7 @@ export default function App() {
           <div className="hero-veu" />
           <div className="hero-conteudo">
             <p className="hero-selo">Desde 2014 · Barreirinhas/MA</p>
-            <h1>Você chega viajante.<br /><span>Sai de família.</span></h1>
+            <h1>Nos Lençóis,<br /><span>você está em boas mãos.</span></h1>
             <p className="hero-texto">Hospedagem acolhedora a 10 minutos do centro, com café da manhã, cozinha compartilhada e ajuda para montar teus passeios e transfers nos Lençóis.</p>
             <div className="hero-acoes">
               <a className="botao botao-amarelo" href="#reserva">Reservar minha cama</a>
